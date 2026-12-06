@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SORAI — Wear Your Everyday Story</title>
+<meta name="description" content="SORAI Clothing Co. Vintage, casual minimalist, playful fashion. Belanja via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=" js"</script>
+<link rel="stylesheet" href="collection.css">
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<a class="skip" href="#home">Lewati ke konten</a>
+<!-- Header: sama dengan Home, About, Contact & Blog -->
+<header class="nav" id="nav">
+  <a href="index.html" class="logo" aria-label="SORAI beranda">SORAI</a>
+  <nav class="links" id="links" aria-label="Navigasi utama">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="collection.html" class="cur" aria-current="page">Collection</a><a href="blog.html">Blog</a><a href="contact.html">Contact Us</a>
+  </nav>
+  <button class="cart-btn" id="cartBtn" aria-label="Buka keranjang">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1 13H7L6 7zM9 7a3 3 0 016 0"/></svg>
+    <span class="badge" id="cartCount">0</span>
+  </button>
+  <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+</header>
+
+<main>
+<section class="vhero" id="home">
+  <!-- Ganti video di assets/banners/ (rasio 16:9, tanpa suara, < 5 MB) -->
+  <video class="vhero-video" id="vheroVideo" autoplay muted loop playsinline preload="metadata"
+         poster="assets/banners/collection-banners.mp4" aria-hidden="true">
+    <source src="assets/banners/collection-banners.mp4" type="video/mp4">
+    <source src="assets/banners/collection-banners.mp4" type="video/webm">
+  </video>
+  <div class="vhero-in">
+    <p class="label l1">SS / FW — Soft Editorial</p>
+    <h1 class="l2">A little vintage.<br><em>A lot of you.</em></h1>
+    <p class="intro l3">Comfort in every look, character in every piece. Pakaian sehari-hari dengan nuansa vintage, playful, dan effortless.</p>
+    <div class="cta l4">
+      <a href="#collection" class="btn ghost">Explore Collection</a>
+      <a href="#shop" class="btn solid">Shop Now</a>
+    </div>
+  </div>
+  <button class="vtoggle" id="vtoggle" type="button" aria-label="Jeda video banner" aria-pressed="false">
+    <span class="pi" aria-hidden="true"></span>
+  </button>
+</section>
+
+<div class="marquee" aria-hidden="true"><div><span>Vintage Chic ✦ Playful Y2K ✦ Urban Streetwear ✦ Casual Minimalist ✦ Vintage Chic ✦ Playful Y2K ✦ Urban Streetwear ✦ Casual Minimalist ✦ </span><span>Vintage Chic ✦ Playful Y2K ✦ Urban Streetwear ✦ Casual Minimalist ✦ Vintage Chic ✦ Playful Y2K ✦ Urban Streetwear ✦ Casual Minimalist ✦ </span></div></div>
+
+<section class="sec" id="collection">
+  <p class="label">The Styles</p><h2>Four ways to wear SORAI</h2>
+  <div class="styles" id="styles"></div>
+</section>
+
+<section class="sec" id="shop">
+  <p class="label">Shop</p><h2>The Collection</h2>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Kategori produk"></div>
+  <p class="filter-note" id="filterNote"></p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="sec new" id="new">
+  <p class="label">Just In</p><h2>New Arrivals</h2>
+  <div class="grid four" id="newGrid"></div>
+</section>
+
+<section class="banner reveal" id="about">
+  <p class="label">Our Story</p>
+  <h2>Comfort in every look.<br><em>Character in every piece.</em></h2>
+  <p>SORAI lahir dari kecintaan pada pakaian yang terasa personal: potongan sederhana, warna hangat, detail kecil yang membuat harimu berkarakter. Dirancang di Indonesia.</p>
+</section>
+
+<section class="sec" id="blog">
+  <p class="label">@sorai.clothing</p><h2>On Instagram</h2>
+  <div class="insta" id="insta"></div>
+</section>
+
+<section class="news" id="contact">
+  <div><h2>Stay in the loop</h2><p>Dapatkan kabar koleksi baru dan penawaran terbatas.</p></div>
+  <form id="newsForm"><label class="sr" for="email">Email</label><input id="email" type="email" placeholder="Email kamu" required><button class="btn solid" type="submit">Subscribe</button></form>
+</section>
+</main>
+
+<!-- Footer: sama dengan Home, About, Contact & Blog -->
+<footer class="footer" id="contact">
+  <div class="f-brand"><a href="index.html" class="logo">SORAI</a><h3>SORAI CLOTHING CO.</h3><p>Trend. Comfort. Identity.</p><small>Designed in Indonesia</small></div>
+  <div><h4>Explore</h4><a href="collection.html">Collection Product</a><a href="collection.html?collection=urban-streetwear">Urban Streetwear</a><a href="collection.html?collection=casual-minimalist">Casual Minimalist</a><a href="collection.html?collection=vintage-chic">Vintage Chic</a><a href="collection.html?collection=playful-y2k">Playful Y2K</a></div>
+  <div><h4>Us</h4><a href="about.html">Our Story</a><a href="about.html#philosophy">Our Philosophy</a><a href="about.html#vision">Our Vision</a><a href="about.html#values">Our Value</a></div>
+  <div><h4>Follow Us</h4><a href="https://instagram.com/soraiofficial" rel="noopener">Instagram</a><a href="https://tiktok.com/" rel="noopener">TikTok</a><a href="mailto:hello.sorai@gmail.com">Email</a></div>
+  <div><h4>Company</h4><a href="contact.html">Contact Us</a><a href="#">Shipping &amp; Returns</a><a href="#">FAQ</a></div>
+  <p class="copy">© 2026 SORAI · ALL RIGHTS RESERVED</p>
+</footer>
+
+<!-- Product detail modal -->
+<div class="overlay" id="overlay" hidden></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mName" hidden></div>
+
+<!-- Cart drawer -->
+<aside class="drawer" id="drawer" aria-label="Keranjang belanja" aria-hidden="true">
+  <div class="d-head"><h3>Your Cart</h3><button id="closeCart" aria-label="Tutup keranjang">✕</button></div>
+  <div class="d-body" id="cartItems"></div>
+  <div class="d-foot"><div class="total"><span>Total</span><strong id="cartTotal">Rp0</strong></div><button class="btn solid wide" id="checkout">Checkout via WhatsApp</button></div>
+</aside>
+
+<button class="top" id="top" aria-label="Kembali ke atas">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<a href="#" class="wa" data-wa aria-label="Chat WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.2 14c-.2.6-1.300 1.200-1.800 1.200-.5.1-1 .2-3.200-.7-2.700-1.100-4.400-3.800-4.500-4-.1-.2-1.100-1.400-1.100-2.700s.7-1.900.9-2.200c.2-.2.500-.3.700-.3h.5c.2 0 .4 0 .6.500l.8 2c.1.200.1.300 0 .5l-.4.600c-.1.100-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.8-1c.2-.2.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.100.1.600-.1 1.200z"/></svg></a>
+<script src="collection.js"></script>
+</body>
+</html>

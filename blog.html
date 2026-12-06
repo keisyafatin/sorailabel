@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog — The SORAI Journal</title>
+<meta name="description" content="Artikel fashion, styling tips, dan inspirasi dari SORAI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=" js"</script>
+<link rel="stylesheet" href="blog.css">
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten</a>
+
+<!-- Header: sama dengan Home, About, Collection & Contact -->
+<header class="nav" id="nav">
+  <a href="index.html" class="logo" aria-label="SORAI beranda">SORAI</a>
+  <nav class="links" id="links" aria-label="Navigasi utama">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="collection.html">Collection</a><a href="blog.html" class="cur" aria-current="page">Blog</a><a href="contact.html">Contact Us</a>
+  </nav>
+  <a class="cart" href="collection.html" aria-label="Keranjang / Collection"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1 13H7L6 7zM9 7a3 3 0 016 0"/></svg></a>
+  <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+</header>
+
+<main id="main">
+<!-- 01 INTRO -->
+<section class="b-intro">
+  <p class="label i1">01 — The Journal · Be Part of SORAI</p>
+  <h1 class="i2">A little note, <em>a little inspiration.</em></h1>
+  <span class="line i3" aria-hidden="true"></span>
+  <p class="desc2 i4">Discover new collections, everyday style inspiration, and stories from Sorai. A little something to keep you inspired.</p>
+  <span class="big" aria-hidden="true">Style is a story.</span>
+</section>
+
+<div class="marquee" aria-hidden="true"><div><span>SORAI JOURNAL ✦ STYLE ✦ STORIES ✦ INSPIRATION ✦ SORAI JOURNAL ✦ STYLE ✦ STORIES ✦ INSPIRATION ✦ </span><span>SORAI JOURNAL ✦ STYLE ✦ STORIES ✦ INSPIRATION ✦ SORAI JOURNAL ✦ STYLE ✦ STORIES ✦ INSPIRATION ✦ </span></div></div>
+
+<!-- 02 ARTIKEL -->
+<section class="posts">
+  <div class="wrap">
+    <div class="bar reveal">
+      <p class="label">02 — Stories &amp; Inspiration</p>
+      <div class="tools">
+        <div class="filters" id="filters" role="group" aria-label="Filter kategori">
+          <button class="chip on" data-f="all" aria-pressed="true">All Articles</button><button class="chip" data-f="Fashion" aria-pressed="false">Fashion</button><button class="chip" data-f="Style" aria-pressed="false">Style</button><button class="chip" data-f="Trends" aria-pressed="false">Trends</button>
+        </div>
+        <div class="search"><label class="sr" for="q">Cari artikel</label><input id="q" type="search" placeholder="Search articles..." autocomplete="off"></div>
+      </div>
+    </div>
+    <p class="status" id="status" role="status" aria-live="polite"></p>
+    <div class="grid" id="grid">
+      <!-- Artikel 01: salin blok <article> ini untuk menambah artikel baru -->
+      <article class="post reveal" data-group="Fashion" style="--d:0.00s">
+        <a class="pimg" href="articles/met-gala.html" tabindex="-1" aria-hidden="true"><img src="assets/blog/met-gala/met-gala.jpg" alt="Red carpet Met Gala dengan tangga bertabur bunga dan gaun merah panjang" loading="lazy"><span class="cap">Sorai Journal / Issue 01</span></a>
+        <div class="pbody">
+          <p class="cat">Fashion Story</p>
+          <h3><a href="articles/met-gala.html">Mengenal Met Gala</a></h3>
+          <p class="desc">Mengenal Met Gala, acara fashion bergengsi dunia yang menghadirkan selebritas, desainer ternama, dan karya busana kreatif dengan tema berbeda setiap tahunnya.</p>
+          <div class="meta"><time datetime="2026-10-31">October 31, 2026</time><a class="more" href="articles/met-gala.html" aria-label="Baca artikel: Mengenal Met Gala">Read Article <i>→</i></a></div>
+        </div>
+      </article>
+      <!-- Artikel 02: salin blok <article> ini untuk menambah artikel baru -->
+      <article class="post reveal" data-group="Fashion" style="--d:0.12s">
+        <a class="pimg" href="articles/peluang-bisnis-fashion.html" tabindex="-1" aria-hidden="true"><img src="assets/blog/fashion-business/fashion-business.jpg" alt="Dua orang merancang koleksi di studio dengan laptop dan sketsa" loading="lazy"><span class="cap">Sorai Journal / Issue 01</span></a>
+        <div class="pbody">
+          <p class="cat">Fashion &amp; Business</p>
+          <h3><a href="articles/peluang-bisnis-fashion.html">Peluang Bisnis Fashion</a></h3>
+          <p class="desc">Pelajari peluang bisnis fashion di era digital, mulai dari menentukan produk, memanfaatkan media sosial, hingga membangun identitas brand.</p>
+          <div class="meta"><time datetime="2026-10-31">October 31, 2026</time><a class="more" href="articles/peluang-bisnis-fashion.html" aria-label="Baca artikel: Peluang Bisnis Fashion">Read Article <i>→</i></a></div>
+        </div>
+      </article>
+      <!-- Artikel 03: salin blok <article> ini untuk menambah artikel baru -->
+      <article class="post reveal" data-group="Style" style="--d:0.24s">
+        <a class="pimg" href="articles/fashion-ekspresi-identitas.html" tabindex="-1" aria-hidden="true"><img src="assets/blog/style-identity/style-identity.jpg" alt="Model street style dengan jaket dan celana longgar di latar abu" loading="lazy"><span class="cap">Sorai Journal / Issue 01</span></a>
+        <div class="pbody">
+          <p class="cat">Style &amp; Identity</p>
+          <h3><a href="articles/fashion-ekspresi-identitas.html">Fashion sebagai Bentuk Ekspresi dan Identitas</a></h3>
+          <p class="desc">Fashion dapat menjadi sarana untuk menunjukkan identitas, kreativitas, dan karakter seseorang melalui pilihan gaya berpakaian.</p>
+          <div class="meta"><time datetime="2026-10-31">October 31, 2026</time><a class="more" href="articles/fashion-ekspresi-identitas.html" aria-label="Baca artikel: Fashion sebagai Bentuk Ekspresi dan Identitas">Read Article <i>→</i></a></div>
+        </div>
+      </article>
+      <!-- Artikel 04: salin blok <article> ini untuk menambah artikel baru -->
+      <article class="post reveal" data-group="Style" style="--d:0.00s">
+        <a class="pimg" href="articles/tips-memilih-outfit.html" tabindex="-1" aria-hidden="true"><img src="assets/blog/outfit-tips/outfit-tips.jpg" alt="Model dengan jeans dan kemeja putih di samping rak pakaian" loading="lazy"><span class="cap">Sorai Journal / Issue 01</span></a>
+        <div class="pbody">
+          <p class="cat">Style Guide</p>
+          <h3><a href="articles/tips-memilih-outfit.html">Tips Memilih Outfit</a></h3>
+          <p class="desc">Simak tips memilih outfit yang menarik dan nyaman, mulai dari pemilihan warna, bahan pakaian, hingga aksesori yang tepat.</p>
+          <div class="meta"><time datetime="2026-10-31">October 31, 2026</time><a class="more" href="articles/tips-memilih-outfit.html" aria-label="Baca artikel: Tips Memilih Outfit">Read Article <i>→</i></a></div>
+        </div>
+      </article>
+      <!-- Artikel 05: salin blok <article> ini untuk menambah artikel baru -->
+      <article class="post reveal" data-group="Trends" style="--d:0.12s">
+        <a class="pimg" href="articles/tren-fashion-anak-muda.html" tabindex="-1" aria-hidden="true"><img src="assets/blog/fashion-trends/fashion-trends.jpg" alt="Lima model muda berpakaian earth tone duduk bersama" loading="lazy"><span class="cap">Sorai Journal / Issue 01</span></a>
+        <div class="pbody">
+          <p class="cat">Fashion Trends</p>
+          <h3><a href="articles/tren-fashion-anak-muda.html">Tren Fashion Anak Muda</a></h3>
+          <p class="desc">Temukan tren fashion anak muda yang menarik, mulai dari streetwear, Korean style, vintage, hingga gaya minimalis.</p>
+          <div class="meta"><time datetime="2026-10-31">October 31, 2026</time><a class="more" href="articles/tren-fashion-anak-muda.html" aria-label="Baca artikel: Tren Fashion Anak Muda">Read Article <i>→</i></a></div>
+        </div>
+      </article>
+      <!-- Artikel 06: salin blok <article> ini untuk menambah artikel baru -->
+      <article class="post reveal" data-group="Fashion" style="--d:0.24s">
+        <a class="pimg" href="articles/mengenal-dunia-fashion.html" tabindex="-1" aria-hidden="true"><img src="assets/blog/fashion-knowledge/fashion-knowledge.jpg" alt="Deretan model dengan beragam gaya berpakaian berwarna-warni" loading="lazy"><span class="cap">Sorai Journal / Issue 01</span></a>
+        <div class="pbody">
+          <p class="cat">Fashion Knowledge</p>
+          <h3><a href="articles/mengenal-dunia-fashion.html">Mengenal Dunia Fashion</a></h3>
+          <p class="desc">Kenali dunia fashion mulai dari pengertian, sejarah, jenis gaya berpakaian, hingga perkembangan fashion dalam kehidupan modern.</p>
+          <div class="meta"><time datetime="2026-10-31">October 31, 2026</time><a class="more" href="articles/mengenal-dunia-fashion.html" aria-label="Baca artikel: Mengenal Dunia Fashion">Read Article <i>→</i></a></div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="empty" hidden>Belum ada artikel yang cocok. Coba kata kunci atau kategori lain.</p>
+  </div>
+</section>
+</main>
+
+<!-- Footer: sama dengan halaman lain -->
+<footer class="footer" id="contact">
+  <div class="f-brand"><a href="index.html" class="logo">SORAI</a><h3>SORAI CLOTHING CO.</h3><p>Trend. Comfort. Identity.</p><small>Designed in Indonesia</small></div>
+  <div><h4>Explore</h4><a href="collection.html">Collection Product</a><a href="collection.html?collection=urban-streetwear">Urban Streetwear</a><a href="collection.html?collection=casual-minimalist">Casual Minimalist</a><a href="collection.html?collection=vintage-chic">Vintage Chic</a><a href="collection.html?collection=playful-y2k">Playful Y2K</a></div>
+  <div><h4>Us</h4><a href="about.html">Our Story</a><a href="about.html#philosophy">Our Philosophy</a><a href="about.html#vision">Our Vision</a><a href="about.html#values">Our Value</a></div>
+  <div><h4>Follow Us</h4><a href="https://instagram.com/soraiofficial" rel="noopener">Instagram</a><a href="https://tiktok.com/" rel="noopener">TikTok</a><a href="mailto:hello.sorai@gmail.com">Email</a></div>
+  <div><h4>Company</h4><a href="contact.html">Contact Us</a><a href="#">Shipping &amp; Returns</a><a href="#">FAQ</a></div>
+  <p class="copy">© 2026 SORAI · ALL RIGHTS RESERVED</p>
+</footer>
+
+<button class="top" id="top" aria-label="Kembali ke atas">↑</button>
+<a class="wa" id="wa" href="#" aria-label="Chat WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.200 14c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.200-.7-2.700-1.100-4.400-3.800-4.500-4-.1-.2-1.100-1.400-1.100-2.700s.7-1.900.9-2.200c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.1-.3.3-.1.6.2.3.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.1.5.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.1.1.6-.1 1.200z"/></svg></a>
+<script src="blog.js"></script>
+</body>
+</html>
