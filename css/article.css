@@ -1,0 +1,42 @@
+/* SORAI Journal — halaman artikel. Dipakai bersama blog.css (navbar, footer, warna). */
+.read-progress{position:fixed;top:0;left:0;height:3px;width:100%;z-index:120;background:var(--lime);transform:scaleX(0);transform-origin:0 50%}
+.article{padding:2.6rem 5vw 1rem}
+.a-head{max-width:860px;margin:0 auto;text-align:center}
+.crumbs{margin-bottom:1.6rem;text-align:left}
+.crumbs a{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--burgundy);font-weight:500;display:inline-block;padding:.4rem 0;border-bottom:1px solid transparent;transition:border-color .3s}
+.crumbs a:hover{border-bottom-color:var(--burgundy)}
+.a-head .label{color:var(--burgundy)}
+.a-head h1{font-size:clamp(2.3rem,6vw,4.2rem);margin:.9rem 0 1.1rem;color:#1c1416;text-wrap:balance}
+.a-meta{display:flex;flex-wrap:wrap;gap:.4rem .7rem;justify-content:center;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+.a-meta i{font-style:normal}
+.a-hero{max-width:720px;margin:2.2rem auto 0;border:1px solid rgba(0,0,0,.55);background:#fff;overflow:hidden}
+.a-hero img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.a-body{max-width:720px;margin:2.6rem auto 0;font-size:1.08rem;line-height:1.9;color:#2a2124}
+.a-body p{margin:0 0 1.3rem}
+.a-body .lead{font-family:var(--serif);font-size:clamp(1.35rem,2.6vw,1.75rem);line-height:1.5;color:var(--burgundy);margin-bottom:2rem;font-weight:500}
+.a-body h2{font-size:clamp(1.6rem,3.4vw,2.2rem);margin:2.6rem 0 1rem;color:#1c1416}
+.a-body ul,.a-body ol{margin:0 0 1.5rem;padding-left:0;list-style:none;counter-reset:n}
+.a-body li{position:relative;padding:.35rem 0 .35rem 1.8rem}
+.a-body ul li::before{content:"";position:absolute;left:.2rem;top:1.12rem;width:7px;height:7px;border-radius:50%;background:var(--burgundy)}
+.a-body ol li{counter-increment:n}.a-body ol li::before{content:counter(n);position:absolute;left:0;top:.4rem;width:1.4rem;font-family:var(--serif);font-weight:600;color:var(--burgundy);font-size:1.2rem}
+.a-body strong{color:#1c1416}
+.a-body a{color:var(--burgundy);text-decoration:underline;text-underline-offset:3px}
+.a-body blockquote{margin:2.4rem 0;padding:.4rem 0 .4rem 1.6rem;border-left:3px solid var(--burgundy);font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,3.4vw,2.2rem);line-height:1.25;color:var(--burgundy)}
+.a-cta{margin:3rem 0 2rem;padding:2.2rem 2rem;border-radius:14px;background:var(--burgundy);color:#fff;text-align:center}
+.a-cta .label{color:#f1c9d6}.a-cta h3{font-size:clamp(1.7rem,4vw,2.4rem);margin:.6rem 0}.a-cta p:not(.label){opacity:.88;margin-bottom:1.3rem}
+.a-share{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1rem;padding:1.2rem 0;border-top:1px solid rgba(0,0,0,.15);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--grey)}
+.a-share a,.a-share button{color:var(--burgundy);font-weight:500;padding:.5rem 1rem;border:1.5px solid var(--burgundy);border-radius:999px;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;min-height:40px;display:inline-flex;align-items:center;transition:background .3s,color .3s}
+.a-share a:hover,.a-share button:hover{background:var(--burgundy);color:#fff}
+.related{padding:3.4rem 0 4.2rem;background:var(--beige);margin-top:2.4rem}
+.related .wrap{max-width:1180px;margin:0 auto;padding:0 5vw}
+.related .label{color:var(--burgundy)}.related h2{margin:.5rem 0 1.8rem}
+.rgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.rcard{display:flex;flex-direction:column;gap:.5rem;background:var(--cream);border:1px solid rgba(0,0,0,.55);padding:.7rem .7rem 1.2rem;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s,border-color .4s}
+.rcard:hover,.rcard:focus-visible{transform:translateY(-5px);box-shadow:0 16px 28px rgba(81,21,44,.18);border-color:var(--burgundy)}
+.rimg{display:block;aspect-ratio:4/3;overflow:hidden;background:#fff}.rimg img{width:100%;height:100%;object-fit:cover;transition:transform .7s}.rcard:hover .rimg img{transform:scale(1.05)}
+.rcat{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin-top:.4rem}
+.rt{font-family:var(--serif);font-size:1.45rem;line-height:1.15;font-weight:500}
+.r-all{margin-top:2rem;text-align:center}
+@media(max-width:860px){.rgrid{grid-template-columns:1fr}.a-body{font-size:1.03rem}}
+@media(max-width:560px){.article{padding-top:1.6rem}.a-cta{padding:1.8rem 1.3rem}}
+@media(prefers-reduced-motion:reduce){.rcard,.rimg img{transition:none}.read-progress{transition:none}}

@@ -8,13 +8,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script>document.documentElement.className+=" js"</script>
-<link rel="stylesheet" href="home.css">
+<link rel="stylesheet" href="css/home.css">
 </head>
 <body>
 <a class="skip" href="#main">Lewati ke konten</a>
 
 <header class="nav" id="nav">
-  <a href="#home" class="logo" aria-label="SORAI beranda">SORAI</a>
+  <a href="#home" class="logo" aria-label="SORAI beranda"><img src="assets/logo/sorai-logo.png" alt="SORAI" width="84" height="34" decoding="async"></a>
   <nav class="links" id="links" aria-label="Navigasi utama">
     <a href="index.html" class="cur" aria-current="page">Home</a><a href="about.html">About</a><a href="collection.html">Collection</a><a href="blog.html">Blog</a><a href="contact.html">Contact Us</a>
   </nav>
@@ -52,11 +52,13 @@
       <p>At SORAI, we believe everyday fashion should feel effortless, expressive, and comfortable. A collection made to accompany your everyday moments while letting your personal style shine.</p>
       <a href="about.html" class="btn dark">Discover Our Story <i>→</i></a>
     </div>
-    <figure class="ph b reveal"><a class="ph-link" href="about.html" aria-label="Kenali SORAI lebih jauh di halaman About"><img src="assets/introduction/intro-second.jpg" alt="Teman-teman bergandengan tangan di zebra cross" loading="lazy"></a><figcaption>Fig. 02 — Crossing paths</figcaption></figure>
+    <figure class="ph b reveal"><a class="ph-link" href="about.html" aria-label="Kenali SORAI lebih jauh di halaman About"><img src="assets/introduction/intro-secondary.jpg" alt="Teman-teman bergandengan tangan di zebra cross" loading="lazy"></a><figcaption>Fig. 02 — Crossing paths</figcaption></figure>
     <svg class="stamp2" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="circ" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs><circle cx="60" cy="60" r="58" fill="#6E1E3B"/><text font-size="10.500" letter-spacing="3.200" fill="#F5F0E8" font-family="DM Sans,sans-serif"><textPath href="#circ">SORAI ✦ EVERYDAY STYLE ✦ SORAI ✦ </textPath></text><text x="60" y="68" text-anchor="middle" font-size="24" fill="#F5F0E8">✦</text></svg>
     <span class="big" aria-hidden="true">Style is a feeling.</span>
   </div>
 </section>
+
+<div class="marquee" aria-hidden="true"><div><span>SORAI ✦ EVERYDAY STYLE ✦ YOUR OWN STORY ✦ SORAI ✦ EVERYDAY STYLE ✦ YOUR OWN STORY ✦ </span><span>SORAI ✦ EVERYDAY STYLE ✦ YOUR OWN STORY ✦ SORAI ✦ EVERYDAY STYLE ✦ YOUR OWN STORY ✦ </span></div></div>
 
 <!-- 02 COLLECTION -->
 <section class="coll" id="collection">
@@ -74,9 +76,17 @@
   <div class="ar-prog" aria-hidden="true"><i id="arProg"></i></div>
 </section>
 
-<!-- 04 REVIEWS -->
+<div class="marquee alt" aria-hidden="true"><div><span>STYLE IS A FEELING ✦ MADE FOR EVERYDAY ✦ WEAR YOUR STORY ✦ STYLE IS A FEELING ✦ MADE FOR EVERYDAY ✦ WEAR YOUR STORY ✦ </span><span>STYLE IS A FEELING ✦ MADE FOR EVERYDAY ✦ WEAR YOUR STORY ✦ STYLE IS A FEELING ✦ MADE FOR EVERYDAY ✦ WEAR YOUR STORY ✦ </span></div></div>
+
+<!-- 04 JOURNAL -->
+<section class="jr" id="journal">
+  <div class="head row reveal"><div><p class="label">04 — The Journal</p><h2>A Little Note, A Little Inspiration</h2></div><a class="btn dark" href="blog.html">All Articles <i>→</i></a></div>
+  <div class="jr-grid"><a class="jc reveal" style="--d:0.00s" href="articles/met-gala.html"><span class="jc-img"><img src="assets/blog/met-gala/met-gala.jpg" alt="Red carpet Met Gala dengan tangga bertabur bunga" loading="lazy"></span><span class="jc-cat">Fashion Story</span><span class="jc-t">Mengenal Met Gala</span><span class="jc-d">Acara fashion paling bergengsi dengan tema berbeda setiap tahunnya.</span><span class="jc-more">Read Article <i aria-hidden="true">→</i></span></a><a class="jc reveal" style="--d:0.12s" href="articles/tips-memilih-outfit.html"><span class="jc-img"><img src="assets/blog/outfit-tips/outfit-tips.jpg" alt="Model dengan jeans dan kemeja putih di samping rak pakaian" loading="lazy"></span><span class="jc-cat">Style Guide</span><span class="jc-t">Tips Memilih Outfit</span><span class="jc-d">Dari warna, bahan, sampai aksesori: panduan outfit yang nyaman.</span><span class="jc-more">Read Article <i aria-hidden="true">→</i></span></a><a class="jc reveal" style="--d:0.24s" href="articles/tren-fashion-anak-muda.html"><span class="jc-img"><img src="assets/blog/fashion-trends/fashion-trends.jpg" alt="Lima model muda berpakaian earth tone duduk bersama" loading="lazy"></span><span class="jc-cat">Fashion Trends</span><span class="jc-t">Tren Fashion Anak Muda</span><span class="jc-d">Streetwear, Korean style, vintage, hingga minimalis.</span><span class="jc-more">Read Article <i aria-hidden="true">→</i></span></a></div>
+</section>
+
+<!-- 05 REVIEWS -->
 <section class="rev" id="reviews" aria-roledescription="carousel" aria-label="Ulasan pelanggan">
-  <div class="head center reveal"><p class="label">04 — Customer Love</p><h2>Love Notes From Our Community</h2><p class="sub2">Little stories from the people who make SORAI special. <span aria-hidden="true">✦ ✦ ✦</span></p></div>
+  <div class="head center reveal"><p class="label">05 — Customer Love</p><h2>Love Notes From Our Community</h2><p class="sub2">Little stories from the people who make SORAI special. <span aria-hidden="true">✦ ✦ ✦</span></p></div>
   <div class="rv">
     <button class="rb prev" id="rPrev" aria-label="Review sebelumnya">←</button>
     <div class="rv-view" id="rView"><div class="rv-track" id="rTrack"></div></div>
@@ -84,19 +94,30 @@
   </div>
   <div class="dots" id="rDots" role="tablist" aria-label="Pilih slide review"></div>
 </section>
+
+<!-- 06 VISIT US -->
+<section class="visit" id="visit">
+  <div class="visit-in reveal">
+    <p class="label">06 — Visit Us</p>
+    <h2>Come say hi, <em>and try it on.</em></h2>
+    <p>Explore the SORAI collection in person, feel the fabrics, and find the style that feels like you. Or reach out on WhatsApp first—we're happy to help.</p>
+    <div class="visit-cta"><a class="btn light" href="about.html#store">Visit Our Store <i>→</i></a><a class="btn line" id="homeWA" href="#" target="_blank" rel="noopener">Chat on WhatsApp <i>→</i></a></div>
+  </div>
+  <span class="visit-big" aria-hidden="true">Wear your story.</span>
+</section>
 </main>
 
 <footer class="footer" id="contact">
-  <div class="f-brand"><a href="index.html" class="logo">SORAI</a><h3>SORAI CLOTHING CO.</h3><p>Trend. Comfort. Identity.</p><small>Designed in Indonesia</small></div>
+  <div class="f-brand"><a href="index.html" class="logo" aria-label="SORAI beranda"><img src="assets/logo/sorai-logo.png" alt="SORAI" width="154" height="62" decoding="async"></a><h3>SORAI CLOTHING CO.</h3><p>Trend. Comfort. Identity.</p><small>Designed in Indonesia</small></div>
   <div><h4>Explore</h4><a href="collection.html">Collection Product</a><a href="collection.html?collection=urban-streetwear">Urban Streetwear</a><a href="collection.html?collection=casual-minimalist">Casual Minimalist</a><a href="collection.html?collection=vintage-chic">Vintage Chic</a><a href="collection.html?collection=playful-y2k">Playful Y2K</a></div>
-  <div><h4>Us</h4><a href="#main">Our Story</a><a href="#philosophy">Our Philosophy</a><a href="#vision">Our Vision</a><a href="#values">Our Value</a></div>
-  <div><h4>Follow Us</h4><a href="https://instagram.com/" rel="noopener">Instagram</a><a href="https://tiktok.com/" rel="noopener">TikTok</a><a href="mailto:hello@sorai.id">Email</a></div>
-  <div><h4>Company</h4><a href="mailto:hello@sorai.id">Contact Us</a><a href="#">Shipping &amp; Returns</a><a href="#">FAQ</a></div>
+  <div><h4>Us</h4><a href="about.html">Our Story</a><a href="about.html#philosophy">Our Philosophy</a><a href="about.html#vision">Our Vision</a><a href="about.html#values">Our Value</a></div>
+  <div><h4>Follow Us</h4><a href="https://instagram.com/soraiofficial" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/6285803422260" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:hello.sorai@gmail.com">Email</a></div>
+  <div><h4>Company</h4><a href="contact.html">Contact Us</a><a href="blog.html">Blog</a><a href="about.html#store">Visit Our Store</a></div>
   <p class="copy">© 2026 SORAI · ALL RIGHTS RESERVED</p>
 </footer>
 
 <button class="top" id="top" aria-label="Kembali ke atas">↑</button>
 <a class="wa" id="wa" href="#" aria-label="Chat WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.200 14c-.2.6-1.300 1.200-1.800 1.200-.5.100-1 .2-3.200-.7-2.700-1.100-4.400-3.800-4.500-4-.1-.2-1.100-1.400-1.100-2.700s.7-1.900.9-2.200c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6c-.1.1-.3.3-.1.6.2.3.8 1.300 1.700 2.100 1.200 1 2.100 1.300 2.400 1.500.3.1.5.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.900.9c.3.1.5.2.5.3.1.1.1.6-.1 1.200z"/></svg></a>
-<script src="home.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>
